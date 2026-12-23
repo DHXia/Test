@@ -4,7 +4,7 @@ import "./styles.css";
 
 const videoUrl =
   import.meta.env.VITE_VIDEO_URL ||
-  "https://github.com/DHXia/Test/releases/latest/download/product-demo.mp4";
+  "https://github.com/DHXia/Test/releases/latest/download/product-demo.webm";
 
 function ArrowIcon() {
   return (
@@ -84,7 +84,7 @@ function App() {
                 onError={() => setVideoFailed(true)}
                 aria-label="产品演示视频"
               >
-                <source src={videoUrl} type="video/mp4" />
+                <source src={videoUrl} type="video/webm" />
                 您的浏览器不支持 HTML 视频播放。
               </video>
             ) : (
@@ -93,7 +93,7 @@ function App() {
                 <p className="placeholder-title">演示视频即将上线</p>
                 <p>
                   将视频文件上传到 GitHub Release，并命名为{" "}
-                  <code>product-demo.mp4</code>，此处会自动播放。
+                  <code>product-demo.webm</code>，此处会自动播放。
                 </p>
                 <a
                   href="https://github.com/DHXia/Test/releases"

@@ -11,10 +11,10 @@ npm run dev
 
 ## 发布演示视频
 
-在仓库的 GitHub Release 上传 MP4 视频，并将文件命名为 `product-demo.mp4`。网站默认从以下地址加载最新 Release 中的视频：
+在仓库的 GitHub Release 上传 WebM 视频，并将文件命名为 `product-demo.webm`。网站默认从以下地址加载最新 Release 中的视频：
 
 ```text
-https://github.com/DHXia/Test/releases/latest/download/product-demo.mp4
+https://github.com/DHXia/Test/releases/latest/download/product-demo.webm
 ```
 
 如果想使用其他视频地址，可在构建时设置 `VITE_VIDEO_URL` 环境变量。
